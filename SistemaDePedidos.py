@@ -1,4 +1,4 @@
-# Arthur Ferreira da SilvaMateus - Matrícula: 17788493775
+# Arthur Ferreira da Silva Mateus
 # Desafio - Sistema de Pedidos - Lanchonete
 
 import threading
